@@ -1,0 +1,23 @@
+{
+  "_comment": "Vacances de la Toussaint 2027 (toutes zones) : du samedi 23 octobre au lundi 8 novembre 2027. 2 passagers (50 ans + 16 ans = 2 adultes pour les compagnies).",
+  "trip_name": "Tokyo - Toussaint 2027",
+  "destination": { "label": "Tokyo", "airports": "HND,NRT" },
+  "origins": [
+    { "key": "paris",  "label": "Paris",  "airports": "CDG,ORY" },
+    { "key": "geneve", "label": "Genève", "airports": "GVA" }
+  ],
+  "date_pairs": [
+    { "outbound": "2027-10-23", "return": "2027-11-07" },
+    { "outbound": "2027-10-24", "return": "2027-11-06" }
+  ],
+  "adults": 2,
+  "currency": "EUR",
+  "max_stops": 1,
+
+  "alerts": {
+    "threshold_per_person": 900,
+    "drop_percent_vs_7_days": 8,
+    "alert_on_new_record_low": true,
+    "weekly_summary_weekday": 0
+  }
+}
