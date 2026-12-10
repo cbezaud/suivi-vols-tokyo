@@ -1,0 +1,36 @@
+{
+ "updated": "2026-12-10T18:24+00:00",
+ "config": {
+  "trip_name": "Tokyo - Toussaint 2027",
+  "destination": {
+   "label": "Tokyo",
+   "airports": "HND,NRT"
+  },
+  "origins": [
+   {
+    "key": "paris",
+    "label": "Paris",
+    "airports": "CDG,ORY"
+   },
+   {
+    "key": "geneve",
+    "label": "Genève",
+    "airports": "GVA"
+   }
+  ],
+  "date_pairs": [
+   {
+    "outbound": "2027-10-23",
+    "return": "2027-11-07"
+   },
+   {
+    "outbound": "2027-10-24",
+    "return": "2027-11-06"
+   }
+  ],
+  "adults": 2,
+  "currency": "EUR"
+ },
+ "threshold_per_person": 900,
+ "rows": []
+}
