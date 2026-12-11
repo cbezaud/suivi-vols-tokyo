@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:24+00:00",
+ "updated": "2026-12-11T23:35+00:00",
  "config": {
   "trip_name": "Tokyo - Toussaint 2027",
   "destination": {
@@ -32,5 +32,40 @@
   "currency": "EUR"
  },
  "threshold_per_person": 900,
- "rows": []
+ "rows": [
+  {
+   "run_date": "2026-12-11",
+   "origin": "geneve",
+   "outbound": "2027-10-24",
+   "return": "2027-11-06",
+   "price_total": 2435,
+   "price_per_person": 1218,
+   "airline": "Finnair",
+   "stops": 1,
+   "duration_min": 2115,
+   "dep_airport": "GVA",
+   "arr_airport": "NRT",
+   "nonstop_price_total": "",
+   "price_level": "typical",
+   "typical_low": 2150,
+   "typical_high": 3200
+  },
+  {
+   "run_date": "2026-12-11",
+   "origin": "paris",
+   "outbound": "2027-10-24",
+   "return": "2027-11-06",
+   "price_total": 2173,
+   "price_per_person": 1086,
+   "airline": "Korean Air",
+   "stops": 1,
+   "duration_min": 1240,
+   "dep_airport": "CDG",
+   "arr_airport": "HND",
+   "nonstop_price_total": 3075,
+   "price_level": "typical",
+   "typical_low": 2050,
+   "typical_high": 2800
+  }
+ ]
 }
