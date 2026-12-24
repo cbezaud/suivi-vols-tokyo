@@ -40,3 +40,7 @@ run_date,origin,outbound,return,price_total,price_per_person,airline,stops,durat
 2026-12-23,geneve,2027-10-24,2027-11-06,2265,1132,Lufthansa,1,1930,GVA,NRT,,,,
 2026-12-23,paris,2027-10-23,2027-11-07,2150,1075,British Airways,1,1535,CDG,HND,4009,typical,2050,2800
 2026-12-23,paris,2027-10-24,2027-11-06,2122,1061,British Airways,1,1040,CDG,HND,3170,typical,2050,2800
+2026-12-24,geneve,2027-10-23,2027-11-07,1626,813,Air China,1,1270,GVA,HND,,,,
+2026-12-24,geneve,2027-10-24,2027-11-06,2462,1231,Austrian,1,1790,GVA,NRT,,typical,2150,3200
+2026-12-24,paris,2027-10-23,2027-11-07,2150,1075,British Airways,1,1535,CDG,HND,3633,typical,2050,2800
+2026-12-24,paris,2027-10-24,2027-11-06,1863,932,Vietnam Airlines,1,2245,CDG,NRT,3354,,,
